@@ -1,0 +1,39 @@
+@for (item of productsdata.products(); track item.id) {
+
+  <div
+    class="card"
+    (click)="openProduct(item.id)"
+  >
+
+    <img
+      [src]="item.image"
+      [alt]="item.name"
+    >
+
+    <div class="card-body">
+
+      <h2>
+        {{ item.name }}
+      </h2>
+
+      <p class="description">
+        {{ item.description }}
+      </p>
+
+    </div>
+
+    <div class="info">
+
+      <span>
+        ⭐ {{ item.rate }}
+      </span>
+
+      <span>
+        ${{ item.price }}
+      </span>
+
+    </div>
+
+  </div>
+
+}
